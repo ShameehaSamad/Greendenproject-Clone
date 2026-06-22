@@ -1,0 +1,82 @@
+*{
+    margin: 0px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:aquamarine;
+    padding: 5px;
+    position: sticky;
+    top: 0px;
+}
+.link{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    font-size: large;   
+}
+.link a{
+    color: gray;
+    text-decoration: none;
+}
+.navbar a:hover{
+    color: black;
+    cursor: pointer;
+}
+
+.card1{
+    display: flex;
+    text-align: center;
+    margin: 20px;
+    justify-content: space-around;
+}
+/* @media screen and (max-width:600px){
+    .c1,.c2,.c3,.c4{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    
+} */
+.price1{
+    display: flex;
+    padding-left: 160px;
+    gap: 5px;
+}
+.b1{
+    background-color: green;
+    color: white;
+    padding: 5px;
+    padding-left: 100px;padding-right: 100px;
+    margin-bottom: 5px;
+}
+.card2{
+    display: flex;
+    text-align: center;
+    margin: 20px;
+    justify-content: space-around;
+}
+/* @media screen and (max-width:600px){
+    .c1,.c2,.c3,.c4{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    
+} */
+.price1{
+    display: flex;
+    padding-left: 160px;
+    gap: 5px;
+}
+.b1{
+    background-color: green;
+    color: white;
+    padding: 5px;
+    padding-left: 100px;padding-right: 100px;
+    margin-bottom: 5px;
+}
+
+.footer{
+    background-color: aquamarine;
+    padding: 30px;
+}

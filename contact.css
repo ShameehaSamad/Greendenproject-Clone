@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:aquamarine;
+    padding: 5px;
+    position: sticky;
+    top: 0px;
+}
+.link{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    font-size: large;   
+}
+.link a{
+    color: gray;
+    text-decoration: none;
+}
+.navbar a:hover{
+    color: black;
+    cursor: pointer;
+}
+
+
+
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin-left: 80px;
+    margin-right: 80px;
+    /* font-size: large; */
+}
+.name{
+    padding: 10px;
+    font-size: medium;
+}
+.email{
+    padding: 10px;
+    margin-top: 20px;
+    font-size: medium;
+}
+.phone{
+    padding: 10px;
+    margin-top: 20px;
+    font-size: medium;
+}
+.comment{
+    padding: 5px;
+    padding-bottom: 80px;
+    margin-top: 20px;
+    font-size: medium;
+}
+.send-message{
+    background-color: green;
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: large;
+    cursor: pointer;
+}
+
+
+.footer{
+    background-color: aquamarine;
+    padding: 30px;
+    margin-top: 230px;
+    
+}
